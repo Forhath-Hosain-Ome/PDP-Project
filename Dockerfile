@@ -18,4 +18,4 @@ RUN python manage.py collectstatic --noinput
 
 EXPOSE 8000
 
-CMD ["gunicorn", "--bind", "0.0.0.0:8000", "pdp_site.wsgi:application"]
+CMD ["gunicorn", "--bind", "0.0.0.0:8001", "pdp_site.wsgi:application"]
